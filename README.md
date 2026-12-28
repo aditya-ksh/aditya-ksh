@@ -41,7 +41,7 @@ I'm a Business Analyst with three years' experience delivering technology and da
 
 ### 📚 Coursework on GitHub
 
-- **[SPSS](https://github.com/aditya-ksh/spss-analysis)**: statistical tests including ANCOVA, MANOVA, Kruskal-Wallis, chi-square and logistic regression, with some group work
+- **[SPSS](https://github.com/aditya-ksh/spss-analysis)**: statistical tests including ANCOVA, MANOVA, chi-square and logistic regression
 - [**Python assignments**](https://github.com/aditya-ksh/Python-assignments): exercises and mini-projects using pandas, PySpark, Spark MLlib and scikit-learn
 
 ## 💼 Experience
