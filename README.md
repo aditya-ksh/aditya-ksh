@@ -4,7 +4,7 @@
 
 I'm a Business Analyst with three years' experience delivering technology and data projects for business clients, from requirements workshops through to UAT and go-live. I work with both technical and non-technical teams, and directly in SQL, Power BI, Tableau and Python.
 
-📍 Ireland • 💼 [LinkedIn](https://www.linkedin.com/in/adi-kshirsagar)
+📍 Ireland • 🌐 [Aditya Kshirsagar: portfolio](https://aditya-ksh.github.io/) • 💼 [LinkedIn](https://www.linkedin.com/in/adi-kshirsagar)
 
 ## 🛠 Skills
 
